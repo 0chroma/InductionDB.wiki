@@ -5,7 +5,8 @@ Dump of ideas for the project:
   - alternatively "upgrade on read" when schema version differs
   - computed properties / tools for managing denormalized data
 - some way to use directly from the outside via websockets
-  - Browsers have limited number of HTTP connections per server -- how to work around this?
+  - alternatively, make it easy to integrate into a server stack
+    - Browsers have limited number of HTTP connections per server so this might be better
   - need to think through security implications
   - middleware for access control
     - query validation
