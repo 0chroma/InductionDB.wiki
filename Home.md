@@ -15,5 +15,6 @@ Dump of ideas for the project:
 - Should it be postgres style, or riak style?
   - could use ops as a mechanism for efficient sync if distributed between nodes
   - if riak style: how to query data globally? Maybe central elasticsearch index? Is that a robust solution?
+  - if riak style: How would subscriptions work? Would it be too chattery if a node had to publish things to other subscribed nodes that are handling clients?
 - Handle object replacement merge issue in a more systematic way
   - what can objects represent at a high level? Can we differentiate between these representations in the data type?
