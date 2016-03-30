@@ -16,9 +16,14 @@ Dump of ideas for the project:
   - could use ops as a mechanism for efficient sync if distributed between nodes
   - if riak style:
     - how to query data globally? Maybe central elasticsearch index? Is that a robust solution?
-      - how would query subscriptions work?
-    - How would subscriptions work? Would it be too chattery if a node had to publish things to other subscribed vnodes that are handling clients?
-    - having aggregates done on an external service could induce query lag -- can do distributed queries on each node or use direct pubsub updates to mitigate
-    - what to do if ops get lost during a vnode failure?
+      - How would subscriptions work? Would it be too chattery if a node had to publish things to other subscribed vnodes that are handling clients?
+      - having aggregates done on an external service could induce query lag -- can do distributed queries on each node or use direct pubsub updates to mitigate
+    - what to do if ops get lost during a vnode failure / netsplit?
+      - could just have good tuning for write availability, see http://docs.basho.com/riak/1.3.1/tutorials/fast-track/Tunable-CAP-Controls-in-Riak/
+      - should probably not rely on tuning though, since offline data sync between a client and a server might be a nice feature in the future, and the issue is similar to the netsplit issue
 - Handle object replacement merge issue in a more systematic way
-  - what can objects represent at a high level? Can we differentiate between these representations in the data type?
+  - CRDTs / OT and data sync
+    - could have users provide a schema which dictates the underlying CRDT behavior (riak allows this -- see how they did it)
+      - this way apps can declaratively describe how conflicts could be resolved
+      - should probably force users to do this anyway so that we can support offline sync easily
+    - what can objects represent at a high level? Can we differentiate between these representations in the data type?
