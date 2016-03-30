@@ -18,6 +18,7 @@ Dump of ideas for the project:
     - how to query data globally? Maybe central elasticsearch index? Is that a robust solution?
       - how would query subscriptions work?
     - How would subscriptions work? Would it be too chattery if a node had to publish things to other subscribed vnodes that are handling clients?
+    - having aggregates done on an external service could induce query lag -- can do distributed queries on each node or use direct pubsub updates to mitigate
     - what to do if ops get lost during a vnode failure?
 - Handle object replacement merge issue in a more systematic way
   - what can objects represent at a high level? Can we differentiate between these representations in the data type?
