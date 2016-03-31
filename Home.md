@@ -29,3 +29,11 @@ Dump of ideas for the project:
       - this way apps can declaratively describe how conflicts could be resolved
       - should probably force users to do this anyway so that we can support offline sync easily
     - what can objects represent at a high level? Can we differentiate between these representations in the data type?
+
+Things I still need to read about:
+- Dotted version vectors
+  - https://docs.basho.com/riak/1.4.8/theory/concepts/dotted-version-vectors/
+  - https://github.com/ricardobcl/Dotted-Version-Vectors
+- look at how other people have handled the edit-conflict-during-sync issue in a product
+  - not all data can be reliably merged when conflicts come up, ie input to freeform textboxes, so learning how this case is handled could be useful
+- look up how DHTs work
