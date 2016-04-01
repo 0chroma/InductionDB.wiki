@@ -33,6 +33,7 @@ Dump of ideas for the project:
 Things I still need to read about:
 - Dotted version vectors
   - https://docs.basho.com/riak/1.4.8/theory/concepts/dotted-version-vectors/
+  - http://docs.basho.com/riak/latest/theory/concepts/context/
   - https://github.com/ricardobcl/Dotted-Version-Vectors
 - look at how other people have handled the edit-conflict-during-sync issue in a product
   - not all data can be reliably merged when conflicts come up, ie input to freeform textboxes, so learning how this case is handled could be useful
