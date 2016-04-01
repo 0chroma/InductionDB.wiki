@@ -31,9 +31,7 @@ Dump of ideas for the project:
     - what can objects represent at a high level? Can we differentiate between these representations in the data type?
 
 Things I still need to read about:
-- Dotted version vectors
-  - https://docs.basho.com/riak/1.4.8/theory/concepts/dotted-version-vectors/
-  - http://docs.basho.com/riak/latest/theory/concepts/context/
+- Dotted version vectors -- riak switched from vector clocks to these, and they're better for our use too
   - https://github.com/ricardobcl/Dotted-Version-Vectors
 - look at how other people have handled the edit-conflict-during-sync issue in a product
   - not all data can be reliably merged when conflicts come up, ie input to freeform textboxes, so learning how this case is handled could be useful
