@@ -4,6 +4,8 @@ Dump of ideas for the project:
   - versioned schemas of objects that can be filled in with data from the document on-disk for backwards compatibility
   - alternatively "upgrade on read" when schema version differs
   - computed properties / tools for managing denormalized data
+  - should have tooling for safe deploy-during-the-day sort of stuff
+  - should handle draft flow where you copy the document's current state -> make change -> write full as well
 - some way to use directly from the outside via websockets
   - alternatively, make it easy to integrate into a server stack
     - Browsers have limited number of HTTP connections per server so this might be better
