@@ -6,6 +6,7 @@ Dump of ideas for the project:
     - chat logs
     - document store (json w/ embedded types)
     - structured text
+    - game states?
 - tools for data management
   - versioned schemas of objects that can be filled in with data from the document on-disk for backwards compatibility
   - alternatively "upgrade on read" when schema version differs
