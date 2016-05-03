@@ -7,6 +7,8 @@ Dump of ideas for the project:
     - document store (json w/ embedded types)
     - structured text
     - game states?
+- high performance features
+  - op composing combined with snapshot framing -- useful for syncing game state between game clients that need 'frames' to determine source of truth, or hot documents that process a lot of changes
 - tools for data management
   - versioned schemas of objects that can be filled in with data from the document on-disk for backwards compatibility
   - alternatively "upgrade on read" when schema version differs
