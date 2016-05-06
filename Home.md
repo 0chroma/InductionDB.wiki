@@ -15,7 +15,7 @@ Dump of ideas for the project:
     - calculate rollback automatically/have user specify rollback plan
     - roll back schema when sending old clients data
     - migrate schema forward when writing ops from old clients
-    - could either upgrade on read, or migrate all at once
+    - could either upgrade on read, or migrate all at once (probs go with former since we don't need to implement queries yet)
     - should work in theory?
   - computed properties / tools for managing denormalized data
   - should be able to roll out new version of app without disconnecting clients
