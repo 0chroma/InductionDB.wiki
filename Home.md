@@ -10,10 +10,16 @@ Dump of ideas for the project:
 - high performance features
   - op composing combined with snapshot framing -- useful for syncing game state between game clients that need 'frames' to determine source of truth, or hot documents that process a lot of changes
 - tools for data management
-  - versioned schemas of objects that can be filled in with data from the document on-disk for backwards compatibility
-  - alternatively "upgrade on read" when schema version differs
+  - schema versioning -- old clients still work with new data
+    - in migration framework, define mapping from old version -> new version
+    - calculate rollback automatically/have user specify rollback plan
+    - roll back schema when sending old clients data
+    - migrate schema forward when writing ops from old clients
+    - could either upgrade on read, or migrate all at once
+    - should work in theory?
   - computed properties / tools for managing denormalized data
-  - should have tooling for safe deploy-during-the-day sort of stuff
+  - should be able to roll out new version of app without disconnecting clients
+    - application logic will be decoupled from the database, so will happen naturally through architectural decision
   - should handle draft flow where you copy the document's current state -> make change -> write full as well
   - handle state bundling problem for isomorphic js rendering -- be able to request documents at specific versions?
 - some way to use directly from the outside via websockets
