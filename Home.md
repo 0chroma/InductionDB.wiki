@@ -51,7 +51,9 @@ Dump of ideas for the project:
 Things I still need to read about:
 - Dotted version vectors -- riak switched from vector clocks to these, and they're better for our use too
   - https://github.com/ricardobcl/Dotted-Version-Vectors
-- CRDT algorithms -- https://github.com/aphyr/meangirls
+- CRDT algorithms
+  - https://github.com/aphyr/meangirls
+  - https://github.com/asonge/loom
 - look at how other people have handled the edit-conflict-during-sync issue in a product
   - not all data can be reliably merged when conflicts come up, ie input to freeform textboxes, so learning how this case is handled could be useful
 - look up how DHTs work
