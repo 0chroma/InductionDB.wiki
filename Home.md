@@ -47,6 +47,9 @@ Dump of ideas for the project:
       - this way apps can declaratively describe how conflicts could be resolved
       - should probably force users to do this anyway so that we can support offline sync easily
     - what can objects represent at a high level? Can we differentiate between these representations in the data type?
+- serialization into LevelDB
+  - options include MsgPack + BSON
+  - might go with BSON, but should benchmark http://stackoverflow.com/questions/6355497/performant-entity-serialization-bson-vs-messagepack-vs-json
 
 Things I still need to read about:
 - Dotted version vectors -- riak switched from vector clocks to these, and they're better for our use too
