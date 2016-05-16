@@ -63,3 +63,4 @@ Things I still need to read about:
 - learn graphql
 - read more about concurrency control algorithms
 - zookeeper / consul
+- http://fabiensanglard.net/quake3/network.php
