@@ -7,6 +7,7 @@ Dump of ideas for the project:
     - document store (json w/ embedded types)
     - structured text
     - game states?
+    - for some of these (chat logs/game states) we'll need to be able to randomly access parts of a document
 - high performance features
   - op composing combined with snapshot framing -- useful for syncing game state between game clients that need 'frames' to determine source of truth, or hot documents that process a lot of changes
 - tools for data management
