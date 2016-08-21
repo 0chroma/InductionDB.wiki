@@ -65,6 +65,14 @@ Things I still need to read about:
 - read more about concurrency control algorithms
 - zookeeper / consul
 - http://fabiensanglard.net/quake3/network.php
+
+Potentially useful reading:
 - http://arxiv.org/abs/1608.03960
 - https://medium.com/@raphlinus/towards-a-unified-theory-of-operational-transformation-and-crdt-70485876f72f#.h6i0yj3bo
 - https://github.com/teh-cmc/seq/blob/master/README.md
+
+Reference implementations:
+- Riak Core:
+  - https://github.com/kanatohodets/elixir_riak_core_ping
+  - https://github.com/kanatohodets/elixir_riak_core_broken_kv
+  - https://github.com/kanatohodets/hashpub
